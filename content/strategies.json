@@ -1,0 +1,1703 @@
+{
+  "version": "1.0.0",
+  "strategies": [
+    {
+      "id": "three-act",
+      "name": "التلات فصول",
+      "origin": "بنية كلاسيكية (أرسطو ثم سيد فيلد في صياغتها الحديثة)",
+      "note": "في نسخ كتير للتلات فصول. اللي هنا ٨ محطات شائعة؛ سيد فيلد بيقسمها لـ«٨ تسلسلات» بنفس المعنى تقريباً.",
+      "bestFor": "أي حكاية خطية، ودي الافتراضي في الكورس.",
+      "steps": [
+        {
+          "id": "setup",
+          "order": 1,
+          "title": "العالم والوضع",
+          "artifact": "خريطة الوضع",
+          "questions": [
+            {
+              "id": "setup",
+              "label": "الحالة اللي بنشوفها قبل ما تتقلب: مين البطل، وإيه اللي ناقص في حياته",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "theme",
+          "order": 2,
+          "title": "الثيمة تتقال",
+          "artifact": "الثيمة",
+          "questions": [
+            {
+              "id": "theme",
+              "label": "مين بيقول الثيمة في سطر (مش خطبة)، وإيه اللي البطل مش فاهمه عنها",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "inciting",
+          "order": 3,
+          "title": "الإشعال",
+          "artifact": "الإشعال",
+          "questions": [
+            {
+              "id": "inciting",
+              "label": "الحدث اللي بيقلب الحياة، وإيه اللي بقى مستحيل بعده",
+              "kind": "text",
+              "required": true,
+              "minChars": 60
+            }
+          ]
+        },
+        {
+          "id": "act1turn",
+          "order": 4,
+          "title": "نهاية الفصل الأول: القرار",
+          "artifact": "نقطة التحول الأولى",
+          "questions": [
+            {
+              "id": "act1turn",
+              "label": "القرار اللي البطل بياخده وبيخش بيه عالم تاني",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "midpoint",
+          "order": 5,
+          "title": "المنتصف",
+          "artifact": "المنتصف",
+          "questions": [
+            {
+              "id": "midpoint",
+              "label": "اللحظة اللي البطل بيفهم فيها حاجة بتقلب اتجاهه",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "crisis",
+          "order": 6,
+          "title": "الأزمة",
+          "artifact": "الأزمة",
+          "questions": [
+            {
+              "id": "crisis",
+              "label": "أصعب لحظة: إيه اللي اتحرق، وإيه الخيارين اللي قدامه",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "climax",
+          "order": 7,
+          "title": "الذروة",
+          "artifact": "الذروة",
+          "questions": [
+            {
+              "id": "climax",
+              "label": "القرار اللي مش رجوع فيه، وإيه اللي بيدفعه",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "resolution",
+          "order": 8,
+          "title": "الحل والصورة الأخيرة",
+          "artifact": "الحل",
+          "questions": [
+            {
+              "id": "resolution",
+              "label": "إيه اللي اتغير في العالم والبطل، وآخر صورة",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heros-journey",
+      "name": "رحلة البطل",
+      "origin": "كامبل (١٧ مرحلة في «البطل بألف وجه») وصياغة فوجلر (١٢ مرحلة)",
+      "note": "اللي هنا ١٢ مرحلة بصياغة فوجلر؛ كامبل نفسه ١٧ مرحلة والترقيم مختلف بين الطبعات.",
+      "bestFor": "حكايات التحول والرحلة، وخيال واسع.",
+      "steps": [
+        {
+          "id": "ordinary",
+          "order": 1,
+          "title": "العالم العادي",
+          "artifact": "العالم العادي",
+          "questions": [
+            {
+              "id": "setup",
+              "label": "حياة البطل قبل الرحلة، وإيه اللي مخنوق فيها",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "call",
+          "order": 2,
+          "title": "النداء",
+          "artifact": "النداء",
+          "questions": [
+            {
+              "id": "inciting",
+              "label": "النداء اللي بيوصل للبطل وإيه اللي بيطلبه منه",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "refusal",
+          "order": 3,
+          "title": "الرفض",
+          "artifact": "الرفض",
+          "questions": [
+            {
+              "id": "debate",
+              "label": "ليه البطل بيرفض، وإيه اللي بيكسره في الآخر",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "mentor",
+          "order": 4,
+          "title": "المعلم",
+          "artifact": "المعلم",
+          "questions": [
+            {
+              "id": "mentor",
+              "label": "مين بيديله أول أداة أو معلومة، وإيه الثمن",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "threshold",
+          "order": 5,
+          "title": "عبور العتبة",
+          "artifact": "العتبة",
+          "questions": [
+            {
+              "id": "act1turn",
+              "label": "أول قرار مش رجوع فيه، وإيه اللي بيقفل وراه",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "tests",
+          "order": 6,
+          "title": "الاختبارات والحلفاء والأعداء",
+          "artifact": "الاختبارات",
+          "questions": [
+            {
+              "id": "bstory",
+              "label": "أول اختبار حقيقي، ومين بقى حليف ومين بقى عدو",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "cave",
+          "order": 7,
+          "title": "الاقتراب من الكهف",
+          "artifact": "الكهف",
+          "questions": [
+            {
+              "id": "approach",
+              "label": "اللحظة اللي البطل بيقرب فيها من أخطر حاجة عنده",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "ordeal",
+          "order": 8,
+          "title": "المحنة",
+          "artifact": "المحنة",
+          "questions": [
+            {
+              "id": "crisis",
+              "label": "الموت الرمزي: إيه اللي بيموت جواه، وإيه اللي بيطلع مكانه",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "reward",
+          "order": 9,
+          "title": "المكافأة",
+          "artifact": "المكافأة",
+          "questions": [
+            {
+              "id": "reward",
+              "label": "إيه اللي كسبه، وليه مش كفاية",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "roadback",
+          "order": 10,
+          "title": "طريق العودة",
+          "artifact": "طريق العودة",
+          "questions": [
+            {
+              "id": "act2turn",
+              "label": "إيه اللي بيجبره يرجع، وإيه اللي مستنيه",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "resurrection",
+          "order": 11,
+          "title": "البعث",
+          "artifact": "البعث",
+          "questions": [
+            {
+              "id": "climax",
+              "label": "الاختبار الأخير: إيه اللي بيثبت إنه بقى حد تاني",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "elixir",
+          "order": 12,
+          "title": "العودة بالإكسير",
+          "artifact": "الإكسير",
+          "questions": [
+            {
+              "id": "resolution",
+              "label": "إيه اللي رجع بيه للعالم، وآخر صورة",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "save-the-cat",
+      "name": "Save the Cat — ١٥ محطة",
+      "origin": "بليك سنايدر، «Save the Cat!» (٢٠٠٥)",
+      "note": "سنايدر بيحدد نسب صفحات تقريبية لكل محطة (مثلاً الإشعال في صفحة ١٢). النسب دي للسيناريو ١١٠ صفحة، وبتتظبط في الرواية.",
+      "bestFor": "حكايات تجارية سريعة الإيقاع.",
+      "steps": [
+        {
+          "id": "opening",
+          "order": 1,
+          "title": "الصورة الافتتاحية",
+          "artifact": "الصورة الافتتاحية",
+          "questions": [
+            {
+              "id": "setup",
+              "label": "أول صورة، وإيه اللي بتقوله عن حالة البطل قبل أي كلام",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "theme",
+          "order": 2,
+          "title": "الثيمة تتقال",
+          "artifact": "الثيمة",
+          "questions": [
+            {
+              "id": "theme",
+              "label": "سطر واحد بيقول الثيمة، ومين اللي بيقوله",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "setup",
+          "order": 3,
+          "title": "التأسيس",
+          "artifact": "التأسيس",
+          "questions": [
+            {
+              "id": "cast",
+              "label": "العالم والناس، وإيه اللي ناقص ومحتاج يتغير",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "catalyst",
+          "order": 4,
+          "title": "المحفّز",
+          "artifact": "المحفّز",
+          "questions": [
+            {
+              "id": "inciting",
+              "label": "الحدث اللي بيكسر الروتين، وإيه اللي بقى مستحيل بعده",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "debate",
+          "order": 5,
+          "title": "الجدل",
+          "artifact": "الجدل",
+          "questions": [
+            {
+              "id": "debate",
+              "label": "البطل بيتردد في إيه، وإيه اللي بيحسم قراره",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "break2",
+          "order": 6,
+          "title": "الدخول في الفصل التاني",
+          "artifact": "الدخول",
+          "questions": [
+            {
+              "id": "act1turn",
+              "label": "القرار اللي بيوديه عالم جديد، وإيه اللي بيخسره",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "bstory",
+          "order": 7,
+          "title": "قصة الـB",
+          "artifact": "قصة الـB",
+          "questions": [
+            {
+              "id": "bstory",
+              "label": "العلاقة اللي بتحمل الثيمة، ومين فيها",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "fun",
+          "order": 8,
+          "title": "الوعود واللعب",
+          "artifact": "الوعود",
+          "questions": [
+            {
+              "id": "fun",
+              "label": "الوعد اللي الغلاف بيديه، وإزاي البطل بيستمتع أو بيتعب فيه",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "midpoint",
+          "order": 9,
+          "title": "المنتصف",
+          "artifact": "المنتصف",
+          "questions": [
+            {
+              "id": "midpoint",
+              "label": "النصر الوهمي أو الهزيمة الوهمية، وإيه اللي بيتقلب",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "badguys",
+          "order": 10,
+          "title": "الخصوم بيقربوا",
+          "artifact": "الضغط",
+          "questions": [
+            {
+              "id": "pinch2",
+              "label": "إزاي الضغط بيزيد من جوه ومن بره",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "allislost",
+          "order": 11,
+          "title": "ضياع كل حاجة",
+          "artifact": "الخسارة",
+          "questions": [
+            {
+              "id": "allislost",
+              "label": "الخسارة الكبيرة، وإيه اللي بيموت (رمزياً أو فعلاً)",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "darknight",
+          "order": 12,
+          "title": "الليل الأسود",
+          "artifact": "الليل الأسود",
+          "questions": [
+            {
+              "id": "darknight",
+              "label": "اللحظة اللي البطل بيسأل فيها ليه يكمل",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "break3",
+          "order": 13,
+          "title": "الدخول في الفصل التالت",
+          "artifact": "الدخول للتالت",
+          "questions": [
+            {
+              "id": "act2turn",
+              "label": "اللي بيديله الفكرة اللي بتحل، ومين اللي بيقولها",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "finale",
+          "order": 14,
+          "title": "النهاية",
+          "artifact": "النهاية",
+          "questions": [
+            {
+              "id": "climax",
+              "label": "الخطة والتنفيذ والقرار اللي مش رجوع فيه",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "final",
+          "order": 15,
+          "title": "الصورة الأخيرة",
+          "artifact": "الصورة الأخيرة",
+          "questions": [
+            {
+              "id": "finalImage",
+              "label": "الصورة اللي بتقفل، وإيه اللي اتغير عنها في الأول",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "snowflake",
+      "name": "طريقة ندفة التلج",
+      "origin": "راندي إنجرمانسون، «The Snowflake Method»",
+      "note": "الطريقة عشر خطوات من جملة لمسودة. الترتيب هنا زي ما إنجرمانسون بيشرحها، وفي نسخ بتضيف خطوات عن الشخصيات.",
+      "bestFor": "اللي بيحب يبني من الصغير للكبير، ومحتاج خريطة قبل الكتابة.",
+      "steps": [
+        {
+          "id": "sentence",
+          "order": 1,
+          "title": "جملة واحدة للحكاية",
+          "artifact": "الجملة",
+          "questions": [
+            {
+              "id": "logline",
+              "label": "الحكاية في جملة: مين، عايز إيه، العائق، الخسارة",
+              "kind": "text",
+              "required": true,
+              "minChars": 60
+            }
+          ]
+        },
+        {
+          "id": "paragraph",
+          "order": 2,
+          "title": "فقرة: البداية والصراع والنهاية",
+          "artifact": "الفقرة",
+          "questions": [
+            {
+              "id": "act1",
+              "label": "خمس جمل: الوضع، المحطة الأولى، المحطة الثانية، المحطة التالتة، الحل",
+              "kind": "text",
+              "required": true,
+              "minChars": 80
+            }
+          ]
+        },
+        {
+          "id": "chars",
+          "order": 3,
+          "title": "ملخص شخصية لكل شخصية رئيسية",
+          "artifact": "ملخصات الشخصيات",
+          "questions": [
+            {
+              "id": "cast",
+              "label": "لكل شخصية: الهدف، الطموح، الإحباط، والتحول",
+              "kind": "text",
+              "required": true,
+              "minChars": 60
+            }
+          ]
+        },
+        {
+          "id": "expand",
+          "order": 4,
+          "title": "كل جملة من الفقرة تبقى فقرة",
+          "artifact": "التوسيع",
+          "questions": [
+            {
+              "id": "act2",
+              "label": "وسّع كل جملة لفقرة كاملة فيها المحطة والتحول",
+              "kind": "text",
+              "required": true,
+              "minChars": 80
+            }
+          ]
+        },
+        {
+          "id": "bios",
+          "order": 5,
+          "title": "سيرة كل شخصية في صفحة",
+          "artifact": "السير",
+          "questions": [
+            {
+              "id": "relations",
+              "label": "سيرة الشخصية: تاريخها، وما بترفض تقوله، وإزاي بتتغير",
+              "kind": "text",
+              "required": true,
+              "minChars": 80
+            }
+          ]
+        },
+        {
+          "id": "fourpages",
+          "order": 6,
+          "title": "أربع صفحات: خريطة كاملة",
+          "artifact": "الأربع صفحات",
+          "questions": [
+            {
+              "id": "beatSheet",
+              "label": "وسّع الفقرات لأربع صفحات: كل حاجة في مكانها",
+              "kind": "text",
+              "required": true,
+              "minChars": 80
+            }
+          ]
+        },
+        {
+          "id": "charts",
+          "order": 7,
+          "title": "جداول الشخصيات",
+          "artifact": "الجداول",
+          "questions": [
+            {
+              "id": "charChart",
+              "label": "جدول لكل شخصية: الاسم، الهدف، الصراع، التحول، العلاقة بالبطل",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "scenelist",
+          "order": 8,
+          "title": "قائمة المشاهد",
+          "artifact": "قائمة المشاهد",
+          "questions": [
+            {
+              "id": "scenes",
+              "label": "قائمة مشاهد: كل مشهد بسطر فيه اللي بيحصل والتحول",
+              "kind": "text",
+              "required": true,
+              "minChars": 60
+            }
+          ]
+        },
+        {
+          "id": "expandscenes",
+          "order": 9,
+          "title": "كل مشهد بفقرة أو أكتر",
+          "artifact": "توسيع المشاهد",
+          "questions": [
+            {
+              "id": "sceneDraft",
+              "label": "وسّع المشاهد المهمة لسرد متصل",
+              "kind": "text",
+              "required": true,
+              "minChars": 200
+            }
+          ]
+        },
+        {
+          "id": "draft",
+          "order": 10,
+          "title": "اكتب المسودة",
+          "artifact": "المسودة",
+          "questions": [
+            {
+              "id": "chapterOne",
+              "label": "ابدأ المسودة من أول فصل",
+              "kind": "textarea",
+              "required": true,
+              "minChars": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seven-point",
+      "name": "السبع نقاط",
+      "origin": "دان ويلز، «The Seven-Point Story Structure»",
+      "note": "ويلز بيشتغل بالترتيب ده للأسباب: البداية من النهاية، وبعدها الوسط، وبعدها الأطراف.",
+      "bestFor": "اللي بيرتبك من كتر المحطات وعايز هيكل صغير.",
+      "steps": [
+        {
+          "id": "resolution",
+          "order": 1,
+          "title": "الحل (بتكتبه الأول)",
+          "artifact": "الحل",
+          "questions": [
+            {
+              "id": "resolution",
+              "label": "النهاية: إيه اللي بيتحسم، والبطل بقى مين",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "hook",
+          "order": 2,
+          "title": "الخطاف",
+          "artifact": "الخطاف",
+          "questions": [
+            {
+              "id": "setup",
+              "label": "البداية: عكس النهاية — البطل في حالة معاكسة",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "turn1",
+          "order": 3,
+          "title": "نقطة التحول ١",
+          "artifact": "التحول الأول",
+          "questions": [
+            {
+              "id": "inciting",
+              "label": "اللي بيخرج البطل من حالته للعالم الجديد",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "pinch1",
+          "order": 4,
+          "title": "الضغطة ١",
+          "artifact": "الضغطة الأولى",
+          "questions": [
+            {
+              "id": "pinch1",
+              "label": "أول ضغط حقيقي من الخصم، وإيه اللي البطل بيخسره",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "midpoint",
+          "order": 5,
+          "title": "المنتصف",
+          "artifact": "المنتصف",
+          "questions": [
+            {
+              "id": "midpoint",
+              "label": "اللحظة اللي البطل بيمسك فيها زمام المبادرة أو بيقع تماماً",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "pinch2",
+          "order": 6,
+          "title": "الضغطة ٢",
+          "artifact": "الضغطة التانية",
+          "questions": [
+            {
+              "id": "pinch2",
+              "label": "أقسى ضغط: الخصم بيمسك اللي البطل بيحبه",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "turn2",
+          "order": 7,
+          "title": "نقطة التحول ٢",
+          "artifact": "التحول التاني",
+          "questions": [
+            {
+              "id": "act2turn",
+              "label": "اللي بيديه آخر أداة أو معلومة قبل النهاية",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "truby-22",
+      "name": "٢٢ خطوة لتروبى",
+      "origin": "جون تروبى، «The Anatomy of Story» (٢٠٠٧)",
+      "note": "تروبى بيعرض ٢٢ بناء في الفصل الخاص بالبنية. الترقيم والتجميع بيختلفوا شوية بين الطبعات والملخصات، فاعتبرها خريطة عمل مش جدول مقدس.",
+      "bestFor": "اللي عايز عمق في الشخصية والأخلاق والخصم.",
+      "steps": [
+        {
+          "id": "selfrev",
+          "order": 1,
+          "title": "كشف الذات والحاجة والرغبة",
+          "artifact": "الحاجة والرغبة",
+          "questions": [
+            {
+              "id": "heroNeed",
+              "label": "إيه اللي البطل محتاج يعرفه عن نفسه، وإيه اللي عايزه بره",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "ghost",
+          "order": 2,
+          "title": "الشبح",
+          "artifact": "الشبح",
+          "questions": [
+            {
+              "id": "heroWound",
+              "label": "الحدث القديم اللي لسه بيأثر فيه",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "order": 3,
+          "title": "عالم الحكاية",
+          "artifact": "العالم",
+          "questions": [
+            {
+              "id": "world",
+              "label": "عالم فيه ضغط حقيقي على البطل",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "weakness",
+          "order": 4,
+          "title": "الضعف",
+          "artifact": "الضعف",
+          "questions": [
+            {
+              "id": "heroFlaw",
+              "label": "الضعف اللي بيوقعّه في الغلط",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "inciting",
+          "order": 5,
+          "title": "الإشعال",
+          "artifact": "الإشعال",
+          "questions": [
+            {
+              "id": "inciting",
+              "label": "الحدث اللي بيبدأ الحكاية فعلاً",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "desire",
+          "order": 6,
+          "title": "الرغبة الكلية",
+          "artifact": "الرغبة",
+          "questions": [
+            {
+              "id": "heroWant",
+              "label": "الهدف الواحد اللي كل المشاهد بتحاول توصله",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "allies",
+          "order": 7,
+          "title": "الحلفاء",
+          "artifact": "الحلفاء",
+          "questions": [
+            {
+              "id": "relations",
+              "label": "مين بيساعده ومين بيعطله، وإيه مصلحة كل واحد",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "opponent",
+          "order": 8,
+          "title": "الخصم",
+          "artifact": "الخصم",
+          "questions": [
+            {
+              "id": "opponent",
+              "label": "الخصم: عايز إيه، وليه هو الصح من وجهة نظره",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "fakeally",
+          "order": 9,
+          "title": "الحليف المزيف",
+          "artifact": "الحليف المزيف",
+          "questions": [
+            {
+              "id": "fakeAlly",
+              "label": "اللي بيبدو حليف وبيطلع خصم، وإيه اللي بيكشفه",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "changed",
+          "order": 10,
+          "title": "الرغبة المتغيرة",
+          "artifact": "الرغبة المتغيرة",
+          "questions": [
+            {
+              "id": "changedDesire",
+              "label": "إزاي الهدف بيتحول بعد أول ضربة",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "plan",
+          "order": 11,
+          "title": "الخطة",
+          "artifact": "الخطة",
+          "questions": [
+            {
+              "id": "plan",
+              "label": "خطة البطل، وإيه اللي بيخليها تفشل",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "oppplan",
+          "order": 12,
+          "title": "خطة الخصم والهجوم المضاد",
+          "artifact": "خطة الخصم",
+          "questions": [
+            {
+              "id": "oppPlan",
+              "label": "إزاي الخصم بيرد، وإيه اللي بيكسر البطل",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "drive",
+          "order": 13,
+          "title": "المحرك",
+          "artifact": "المحرك",
+          "questions": [
+            {
+              "id": "drive",
+              "label": "إيه اللي بيخلي البطل يكمل بعد كل ضربة",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "defeat",
+          "order": 14,
+          "title": "الهزيمة الظاهرة",
+          "artifact": "الهزيمة",
+          "questions": [
+            {
+              "id": "allislost",
+              "label": "الهزيمة اللي بتبدو نهائية",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "rev2",
+          "order": 15,
+          "title": "الكشف التاني والقرار",
+          "artifact": "الكشف التاني",
+          "questions": [
+            {
+              "id": "rev2",
+              "label": "اللي بيفهمه البطل، والقرار اللي بياخده",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "audrev",
+          "order": 16,
+          "title": "كشف الجمهور",
+          "artifact": "كشف الجمهور",
+          "questions": [
+            {
+              "id": "audRev",
+              "label": "اللي الجمهور يعرفه والبطل لسه مش عارفه",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "rev3",
+          "order": 17,
+          "title": "الكشف التالت والقرار",
+          "artifact": "الكشف التالت",
+          "questions": [
+            {
+              "id": "rev3",
+              "label": "الكشف اللي بيحسم القرار النهائي",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "gate",
+          "order": 18,
+          "title": "البوابة والمواجهة",
+          "artifact": "البوابة",
+          "questions": [
+            {
+              "id": "gate",
+              "label": "لحظة المواجهة اللي مش رجوع فيها",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "battle",
+          "order": 19,
+          "title": "المعركة",
+          "artifact": "المعركة",
+          "questions": [
+            {
+              "id": "climax",
+              "label": "المعركة النهائية: إيه اللي بيحصل وإيه اللي بيتكلف",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "selfrev2",
+          "order": 20,
+          "title": "كشف الذات",
+          "artifact": "كشف الذات",
+          "questions": [
+            {
+              "id": "selfRev",
+              "label": "إيه اللي البطل بيعرفه عن نفسه في الآخر",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "moral",
+          "order": 21,
+          "title": "القرار الأخلاقي",
+          "artifact": "القرار الأخلاقي",
+          "questions": [
+            {
+              "id": "moral",
+              "label": "القرار اللي بياخده بعد ما فهم، وإيه اللي بيدفعه",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "equilibrium",
+          "order": 22,
+          "title": "توازن جديد",
+          "artifact": "التوازن الجديد",
+          "questions": [
+            {
+              "id": "resolution",
+              "label": "العالم بعد الحكاية، وآخر صورة",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mckee",
+      "name": "بنية ماكِى",
+      "origin": "روبرت ماكِى، «Story» (١٩٩٧)",
+      "note": "ماكِى بيرفض قوالب المحطات؛ عنده خمسة أجزاء + «الفكرة المسيطرة» + مبدأ إن المشهد لازم يغيّر قيمة. اللي هنا تلخيص لمبدئه مش جدول محطات.",
+      "bestFor": "اللي بيفكر في القيمة والتحول أكتر من الأرقام.",
+      "steps": [
+        {
+          "id": "idea",
+          "order": 1,
+          "title": "الفكرة المسيطرة",
+          "artifact": "الفكرة المسيطرة",
+          "questions": [
+            {
+              "id": "theme",
+              "label": "الحكاية بتقول إيه عن الحياة في جملة، من غير وعظ",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "inciting",
+          "order": 2,
+          "title": "الحادث المحرّض",
+          "artifact": "الحادث المحرّض",
+          "questions": [
+            {
+              "id": "inciting",
+              "label": "الحدث اللي بيقلب التوازن، وإيه اللي بيطلبه من البطل",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "complications",
+          "order": 3,
+          "title": "التعقيدات المتدرجة",
+          "artifact": "التعقيدات",
+          "questions": [
+            {
+              "id": "act2",
+              "label": "سلسلة التعقيدات: كل حل بيفتح مشكلة أكبر، وإيه اللي بيتضيق",
+              "kind": "text",
+              "required": true,
+              "minChars": 60
+            }
+          ]
+        },
+        {
+          "id": "crisis",
+          "order": 4,
+          "title": "الأزمة (المعضلة)",
+          "artifact": "المعضلة",
+          "questions": [
+            {
+              "id": "crisis",
+              "label": "المعضلة الحقيقية: الخيارين اللي كل واحد فيهم بيكلفه حاجة",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "climax",
+          "order": 5,
+          "title": "الذروة",
+          "artifact": "الذروة",
+          "questions": [
+            {
+              "id": "climax",
+              "label": "الفعل اللي بيحسم المعضلة، وإيه اللي بيتكلف",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "resolution",
+          "order": 6,
+          "title": "الحل",
+          "artifact": "الحل",
+          "questions": [
+            {
+              "id": "resolution",
+              "label": "التوازن الجديد، وآخر صورة",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "freytag",
+      "name": "هرم فريتاج",
+      "origin": "جوستاف فريتاج، «Technik des Dramas» (١٨٦٣) — لتحليل التراجيديا اليونانية",
+      "note": "فريتاج بنى الهرم على المأساة الكلاسيكية. استخدمه كمسطرة تحليل مش كقالب كتابة حديث.",
+      "bestFor": "تحليل أو بناء تراجيديا صاعدة.",
+      "steps": [
+        {
+          "id": "exposition",
+          "order": 1,
+          "title": "العرض",
+          "artifact": "العرض",
+          "questions": [
+            {
+              "id": "setup",
+              "label": "المعلومات اللي لازم نعرفها قبل ما تبدأ الحركة",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "rising",
+          "order": 2,
+          "title": "الحركة الصاعدة",
+          "artifact": "الصعود",
+          "questions": [
+            {
+              "id": "act1",
+              "label": "التعقيدات اللي بتصعد، وإيه اللي بيتضيق",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "climax",
+          "order": 3,
+          "title": "الذروة",
+          "artifact": "الذروة",
+          "questions": [
+            {
+              "id": "climax",
+              "label": "نقطة التحول الكبرى اللي بعدها كل حاجة مختلفة",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "falling",
+          "order": 4,
+          "title": "الحركة الهابطة",
+          "artifact": "الهبوط",
+          "questions": [
+            {
+              "id": "act2turn",
+              "label": "النتائج بتتوالى، وإيه اللي بقى مش ممكن يتصلح",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "denouement",
+          "order": 5,
+          "title": "الحل",
+          "artifact": "الحل",
+          "questions": [
+            {
+              "id": "resolution",
+              "label": "الكشف الأخير والتوازن الجديد",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kishotenketsu",
+      "name": "كي-شو-تن-كيتسو",
+      "origin": "بنية يابانية من أربع حركات (تقديم، تطوير، تحوّل، خاتمة)",
+      "note": "البنية دي مش شرط فيها صراع مركزي؛ التحول (تن) بيجي من زاوية جديدة مش من خصم. مختلفة عن التلات فصول في ده.",
+      "bestFor": "حكايات هادية، أو حكايات عن معنى مش عن صراع.",
+      "steps": [
+        {
+          "id": "ki",
+          "order": 1,
+          "title": "كي — التقديم",
+          "artifact": "التقديم",
+          "questions": [
+            {
+              "id": "setup",
+              "label": "اللي بنقدمه: الناس والمكان والجو",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "sho",
+          "order": 2,
+          "title": "شو — التطوير",
+          "artifact": "التطوير",
+          "questions": [
+            {
+              "id": "act1",
+              "label": "إزاي بنوسّع العالم والعلاقات من غير صراع مباشر",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "ten",
+          "order": 3,
+          "title": "تن — التحول",
+          "artifact": "التحول",
+          "questions": [
+            {
+              "id": "midpoint",
+              "label": "الزاوية الجديدة اللي بتقلب فهمنا لكل اللي فات",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "ketsu",
+          "order": 4,
+          "title": "كيتسو — الخاتمة",
+          "artifact": "الخاتمة",
+          "questions": [
+            {
+              "id": "resolution",
+              "label": "إزاي الحكاية بتجمع الاتنين في معنى واحد",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene-sequel",
+      "name": "مشهد-تتمة (سوين)",
+      "origin": "دوايت سوين، «Techniques of the Selling Writer» (١٩٦٥)",
+      "note": "الوحدة عند سوين مشهد (هدف، صراع، كارثة) وبعدها تتمة (رد فعل، معضلة، قرار). بتتكرر وتتسلسل.",
+      "bestFor": "ضبط إيقاع الفصول والمشاهد، وده اللي بيحدد الإحساس بالسرعة.",
+      "steps": [
+        {
+          "id": "goal",
+          "order": 1,
+          "title": "هدف المشهد",
+          "artifact": "هدف المشهد",
+          "questions": [
+            {
+              "id": "sceneGoal",
+              "label": "الشخصية عايزة إيه في المشهد ده بالظبط",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "conflict",
+          "order": 2,
+          "title": "صراع المشهد",
+          "artifact": "صراع المشهد",
+          "questions": [
+            {
+              "id": "sceneConflict",
+              "label": "مين أو إيه اللي بيمنعها، وإزاي",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "disaster",
+          "order": 3,
+          "title": "كارثة المشهد",
+          "artifact": "كارثة المشهد",
+          "questions": [
+            {
+              "id": "sceneDisaster",
+              "label": "إيه اللي بيخيب (أو بيتحقق بثمن)، وإيه السؤال الجديد",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "reaction",
+          "order": 4,
+          "title": "رد الفعل",
+          "artifact": "رد الفعل",
+          "questions": [
+            {
+              "id": "sequelReaction",
+              "label": "إزاي الشخصية بتهضم اللي حصل، وإيه أول حاجة بتحسها",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "dilemma",
+          "order": 5,
+          "title": "المعضلة",
+          "artifact": "المعضلة",
+          "questions": [
+            {
+              "id": "sequelDilemma",
+              "label": "الخيارين اللي قدامها، وإيه تكلفة كل واحد",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "decision",
+          "order": 6,
+          "title": "القرار",
+          "artifact": "القرار",
+          "questions": [
+            {
+              "id": "sequelDecision",
+              "label": "القرار اللي بيفتح المشهد الجاي",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "character-egri",
+      "name": "بناء الشخصية (إيجري + الكذبة)",
+      "origin": "لاجوس إيجري «The Art of Dramatic Writing» (١٩٤٦)، وكذبة الشخصية في صياغة ك.م. ويلاند",
+      "note": "إيجري بيبني الشخصية على تلات أبعاد (جسدي، اجتماعي، نفسي) وعلى «العمود الفقري» (الإرادة). «الكذبة اللي بيؤمن بيها» صياغة حديثة شائعة، مش من إيجري.",
+      "bestFor": "قبل ما تكتب أي مشهد: تعرف مين الشخصية وإيه اللي بيحركها.",
+      "steps": [
+        {
+          "id": "premise",
+          "order": 1,
+          "title": "الفرضية",
+          "artifact": "الفرضية",
+          "questions": [
+            {
+              "id": "premise",
+              "label": "الحكاية بتثبت إيه عن الإنسان في جملة واحدة",
+              "kind": "text",
+              "required": true,
+              "minChars": 30
+            }
+          ]
+        },
+        {
+          "id": "phys",
+          "order": 2,
+          "title": "البعد الجسدي",
+          "artifact": "البعد الجسدي",
+          "questions": [
+            {
+              "id": "heroPhys",
+              "label": "الجسد والصحة والعمر وأثرهم على قراراته",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "order": 3,
+          "title": "البعد الاجتماعي",
+          "artifact": "البعد الاجتماعي",
+          "questions": [
+            {
+              "id": "heroSocial",
+              "label": "الطبقة والبيت والشغل والناس اللي حواليه",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "psych",
+          "order": 4,
+          "title": "البعد النفسي",
+          "artifact": "البعد النفسي",
+          "questions": [
+            {
+              "id": "heroWound",
+              "label": "الجرح والخوف والكذبة اللي بيؤمن بيها",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "spine",
+          "order": 5,
+          "title": "العمود الفقري: الإرادة",
+          "artifact": "العمود الفقري",
+          "questions": [
+            {
+              "id": "heroWant",
+              "label": "الهدف اللي بيحرك كل قرار، وإيه اللي بيستعد يدفعه",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        },
+        {
+          "id": "arc",
+          "order": 6,
+          "title": "خط التحول",
+          "artifact": "خط التحول",
+          "questions": [
+            {
+              "id": "heroArc",
+              "label": "الشخصية بتفهم إيه في الآخر، وإيه اللي بيتغير فيها",
+              "kind": "text",
+              "required": true,
+              "minChars": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-mckee",
+      "name": "الحوار: هدف وتكتيك ونص تحتي",
+      "origin": "ماكِى في «Dialogue» (٢٠١٦)، وفكرة «المعاملة بالمكانة» من كيث جونستون",
+      "note": "مفيش قواعد ثابتة للحوار؛ اللي هنا مبادئ شغالة مش قوانين. جونستون بيتكلم عن المكانة (status) كأداة أداء وكتابة.",
+      "bestFor": "لما الحوار يطلع شرح أو كلام ميت.",
+      "steps": [
+        {
+          "id": "objective",
+          "order": 1,
+          "title": "هدف المتكلم",
+          "artifact": "الهدف",
+          "questions": [
+            {
+              "id": "dlgObjective",
+              "label": "كل شخصية عايزة إيه من التاني في المشهد ده",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "obstacle",
+          "order": 2,
+          "title": "العائق",
+          "artifact": "العائق",
+          "questions": [
+            {
+              "id": "dlgObstacle",
+              "label": "ليه التاني مش هيديه اللي عايزه",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "tactic",
+          "order": 3,
+          "title": "التكتيك",
+          "artifact": "التكتيك",
+          "questions": [
+            {
+              "id": "dlgTactic",
+              "label": "إزاي بيحاول: بيضغط، بيستعطف، بيهدد، بيكذب — وإيه اللي بيغيّره",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        },
+        {
+          "id": "subtext",
+          "order": 4,
+          "title": "النص التحتي",
+          "artifact": "النص التحتي",
+          "questions": [
+            {
+              "id": "subtext",
+              "label": "إيه اللي تحت الكلام: اللي محدش بيقوله، وإزاي بيبان",
+              "kind": "text",
+              "required": true,
+              "minChars": 30
+            }
+          ]
+        },
+        {
+          "id": "beats",
+          "order": 5,
+          "title": "تغيّر الإيقاع",
+          "artifact": "الإيقاع",
+          "questions": [
+            {
+              "id": "dlgBeats",
+              "label": "فين الحوار بيتقلب: اللحظة اللي حد بيكسب فيها جولة",
+              "kind": "text",
+              "required": true,
+              "minChars": 25
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>من فكرة لرواية — خطوات بتتجمع في مسودة</title>
+<meta name="description" content="خطوات تفكير محددة تسألك أسئلة، تختار من اتجاهات، وتجمّع اللي اخترته في مسودة رواية واحدة. الكود مفتوح والمحتوى من دليل «إزاي تبني سيناريو رواية».">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span><h1>من فكرة لرواية</h1></div>
+    <p class="tag">مش كورس تتفرج عليه. خطوات بتسألك، بتختار من اتجاهات، واللي بتختاره بيتجمع في مسودة واحدة بتكبر قدامك.</p>
+    <nav class="tabs" id="tabs">
+      <button data-tab="steps" class="active">الخطوات</button>
+      <button data-tab="project">مشروعي</button>
+      <button data-tab="book">الكتاب</button>
+      <button data-tab="rubric">الروبرك</button>
+      <button data-tab="api">API</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <section id="view-steps" class="view">
+    <div class="card" id="strategyCard">
+      <div class="row">
+        <div><b>طريقة التفكير</b>
+          <p class="muted" id="strategyNote" style="margin:2px 0 0"></p></div>
+        <select id="strategyPick" style="max-width:260px"></select>
+      </div>
+    </div>
+    <div class="gatemap" id="gatemap" aria-label="خريطة المسار"></div>
+    <div id="progressNote"></div>
+    <div id="stepList" class="stage-list"></div>
+    <div id="stepPanel"></div>
+  </section>
+  <section id="view-project" class="view hidden"></section>
+  <section id="view-book" class="view hidden"></section>
+  <section id="view-rubric" class="view hidden"></section>
+  <section id="view-api" class="view hidden"></section>
+</main>
+
+<footer class="wrap foot">
+  <p>محتوى الخطوات مبني على دليل «إزاي تبني سيناريو رواية» — فارس كمال. الكود مفتوح المصدر، والاستضافة مجانية، ومفيش خدمة مدفوعة.</p>
+  <p class="muted">مفيش ذكاء اصطناعي في الطريق: أسئلة واتجاهات وقوالب، وإجاباتك هي اللي بتكبر.</p>
+</footer>
+<script src="/app.js" type="module"></script>
+</body>
+</html>
